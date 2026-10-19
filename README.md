@@ -6,7 +6,7 @@ Official **Linux binary distribution** for CloakDesk. The application source rep
 
 Open **[Latest release](https://github.com/sender-dev/CloakDesk-downloads/releases/latest)** and select the package matching your distribution:
 
-- **AppImage** — portable application bundle. On Linux it still requires the WebKitGTK 4.1 runtime provided by the host OS.
+- **AppImage** — portable application bundle. It bundles the GTK/WebKitGTK libraries that Tauri's packager can collect; the host still needs a compatible glibc, desktop graphics stack, and FUSE compatibility if using AppImage mounting.
 - **DEB** — Ubuntu, Debian, Linux Mint and derivatives. Installing through the package manager resolves declared native dependencies.
 - **RPM** — Fedora and compatible RPM distributions. Installing through DNF resolves declared native dependencies.
 - **SHA256SUMS.txt** — SHA-256 checksums for all packages in the release.
@@ -20,13 +20,13 @@ Bun, Node.js, Rust and Cargo are build-time tools only and are not needed on end
 For DEB, open the package installer or run:
 
 ~~~bash
-sudo apt install ./cloakdesk_*.deb
+sudo apt install ./CloakDesk_*.deb
 ~~~
 
 For RPM, open the package installer or run:
 
 ~~~bash
-sudo dnf install ./cloakdesk-*.rpm
+sudo dnf install ./CloakDesk-*.rpm
 ~~~
 
 For AppImage:
@@ -36,7 +36,7 @@ chmod +x ./CloakDesk_*.AppImage
 ./CloakDesk_*.AppImage
 ~~~
 
-The AppImage cannot install system libraries on the user's behalf. If WebKitGTK is missing on Ubuntu/Debian, install it with **sudo apt install libwebkit2gtk-4.1-0 libgtk-3-0 libayatana-appindicator3-1**.
+AppImage does not install system packages on the user's behalf. If it cannot mount because FUSE compatibility is missing, install the distribution's FUSE compatibility package or use the DEB/RPM package instead.
 
 ## Security and integrity
 
