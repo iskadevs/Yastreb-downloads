@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yastreb — скачать для Windows, macOS, Linux</title>
+<meta name="description" content="Скачайте Yastreb — антидетект менеджер изолированных браузерных профилей. Версии для Windows, macOS (Apple Silicon и Intel) и Linux (AppImage, DEB, RPM). Проверка по SHA-256.">
+<style>
+  :root{
+    --bg:#0b0f14; --bg2:#10161d; --line:#1f2937; --line2:#27334a;
+    --text:#e8edf3; --muted:#94a3b8; --accent:#22d3ee; --ok:#34d399;
+    --card:#131a22; --card-hover:#172130;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,15,20,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:18px}
+  .brand-mark{width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,#0ea5e9,#22d3ee);display:flex;align-items:center;justify-content:center;color:#04121a;font-weight:800}
+  .nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:14px}
+  .nav a:hover{color:var(--text)}
+  .hero{padding:72px 0 40px;text-align:center}
+  .hero .kicker{color:var(--accent);font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+  .hero h1{font-size:46px;font-weight:800;letter-spacing:-.02em;margin:14px 0 14px}
+  .hero p{color:var(--muted);max-width:640px;margin:0 auto;font-size:17px}
+  .os-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;padding:20px 0 10px}
+  .os-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.15s}
+  .os-card:hover{border-color:var(--line2);background:var(--card-hover)}
+  .os-card h3{font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:6px}
+  .os-card .os-desc{color:var(--muted);font-size:13.5px;margin-bottom:14px}
+  .arch{display:flex;flex-direction:column;gap:8px}
+  .dl-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#0e1520}
+  .dl-row .fname{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;word-break:break-all}
+  .dl-row .fs{color:var(--muted);font-size:11.5px;white-space:nowrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#04121a;font-weight:700;padding:9px 16px;border-radius:9px;text-decoration:none;font-size:13.5px;white-space:nowrap}
+  .btn:hover{filter:brightness(1.08)}
+  .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent);padding:8px 14px}
+  .note{text-align:center;color:var(--muted);font-size:13px;margin:26px 0 8px}
+  .checksum{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:20px 0 10px}
+  .checksum h3{font-size:16px;margin-bottom:10px}
+  .checksum pre{background:#0a0f15;border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font-size:12px;color:var(--muted)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .step .n{color:var(--accent);font-weight:800;font-size:12px;letter-spacing:.1em}
+  .step p{color:var(--muted);font-size:13.5px;margin-top:4px}
+  code{background:#0a0f15;border:1px solid var(--line);border-radius:6px;padding:2px 6px;font-family:ui-monospace,Menlo,monospace;font-size:12px}
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;text-align:center;color:var(--muted);font-size:13px}
+  footer a{color:var(--muted)}
+  footer a:hover{color:var(--text)}
+  .pill{display:inline-block;background:rgba(34,211,238,.12);color:var(--accent);border:1px solid rgba(34,211,238,.3);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><span class="brand-mark">Я</span>Yastreb</a>
+    <nav><a href="#download">Скачать</a><a href="#verify">Проверка</a><a href="#install">Установка</a></nav>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <p class="kicker">Anti-detect browser profile manager</p>
+  <h1>Скачайте Yastreb</h1>
+  <p>Изолированные браузерные профили, фингерпринт-аудит, управление прокси и собственным движком. Версии для всех платформ — исходный код приватный, здесь только официальные установочные пакеты.</p>
+</section>
+
+<main class="wrap" id="download">
+  <div class="os-grid">
+    <!-- Windows -->
+    <div class="os-card">
+      <h3>🪟 Windows</h3>
+      <p class="os-desc">Windows 10 / 11, x64. Требуется WebView2.</p>
+      <div class="arch">
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_x64-setup.exe</span>
+          <a class="btn" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_x64-setup.exe">Скачать</a>
+        </div>
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_x64_en-US.msi</span>
+          <a class="btn ghost" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_x64_en-US.msi">MSI</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- macOS -->
+    <div class="os-card">
+      <h3>🍎 macOS</h3>
+      <p class="os-desc">macOS 11+. Выберите Intel или Apple Silicon.</p>
+      <div class="arch">
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_x64.dmg</span>
+          <a class="btn" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_x64.dmg">Intel</a>
+        </div>
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_aarch64.dmg</span>
+          <a class="btn" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_aarch64.dmg">Apple Silicon</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Linux -->
+    <div class="os-card">
+      <h3>🐧 Linux</h3>
+      <p class="os-desc">x64. Выберите формат под свой дистрибутив.</p>
+      <div class="arch">
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_amd64.AppImage</span>
+          <a class="btn" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_amd64.AppImage">AppImage</a>
+        </div>
+        <div class="dl-row">
+          <span class="fname">Yastreb_0.1.4_amd64.deb</span>
+          <a class="btn ghost" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb_0.1.4_amd64.deb">Debian/Ubuntu</a>
+        </div>
+        <div class="dl-row">
+          <span class="fname">Yastreb-0.1.4-1.x86_64.rpm</span>
+          <a class="btn ghost" href="https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/Yastreb-0.1.4-1.x86_64.rpm">Fedora/RHEL</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="note"><a class="pill" href="https://github.com/iskadevs/Yastreb-downloads/releases/latest">Смотреть все релизы →</a></p>
+
+  <div class="checksum" id="verify">
+    <h3>Проверка целостности (SHA-256)</h3>
+    <p style="color:var(--muted);font-size:13.5px;margin-bottom:10px">Все пакеты — в одном файле <code>SHA256SUMS.txt</code>. Скачайте его рядом с пакетом и выполните проверку.</p>
+    <pre>curl -LO https://github.com/iskadevs/Yastreb-downloads/releases/download/v0.1.4/SHA256SUMS.txt
+sha256sum -c SHA256SUMS.txt</pre>
+  </div>
+
+  <div class="checksum" id="install">
+    <h3>Установка</h3>
+    <div class="steps">
+      <div class="step">
+        <div class="n">LINUX · DEB</div>
+        <p><code>sudo apt install ./Yastreb_*.deb</code></p>
+      </div>
+      <div class="step">
+        <div class="n">LINUX · RPM</div>
+        <p><code>sudo dnf install ./Yastreb-*.rpm</code></p>
+      </div>
+      <div class="step">
+        <div class="n">LINUX · APPIMAGE</div>
+        <p><code>chmod +x ./Yastreb_*.AppImage<br>./Yastreb_*.AppImage</code></p>
+      </div>
+      <div class="step">
+        <div class="n">MACOS · DMG</div>
+        <p>Двойной клик, затем ПКМ → Открыть (или <code>xattr -dr com.apple.quarantine</code>).</p>
+      </div>
+      <div class="step">
+        <div class="n">WINDOWS · EXE</div>
+        <p>Запустите установщик и следуйте мастеру.</p>
+      </div>
+    </div>
+    <p style="color:var(--muted);font-size:13px;margin-top:16px">На первом запуске приложение само загрузит совместимый движок браузера, проверит его SHA-256 и установит для текущего пользователя. Bun, Node.js и Rust не нужны.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Yastreb · Антидетект менеджер браузерных профилей</p>
+    <p style="margin-top:6px"><a href="https://github.com/iskadevs/Yastreb-downloads">Репозиторий загрузок</a> · <a href="https://yastreb.xyz">yastreb.xyz</a></p>
+  </div>
+</footer>
+</body>
+</html>
